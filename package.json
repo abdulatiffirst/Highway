@@ -1,0 +1,12 @@
+{
+  "name": "highway",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Highway — учёт товаров, продаж и денег для магазина автотоваров",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "start": "node server/main.js",
+    "test": "node --test --test-reporter=spec \"tests/*.test.js\""
+  }
+}
